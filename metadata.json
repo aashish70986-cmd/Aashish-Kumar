@@ -1,0 +1,6 @@
+{
+  "name": "Medieval Village",
+  "description": "Build and manage your own medieval village: gather resources, construct buildings, assign jobs to villagers, and complete quests.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
